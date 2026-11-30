@@ -22,10 +22,10 @@
       "title": "A diachronic view on non-verbal predication",
       "authors": "Mauri, Caterina; Sansò, Andrea",
       "year": 2026,
-      "citation": "Mauri, Caterina; Sansò, Andrea, A diachronic view on non-verbal predication, in: Non-verbal Predication in the World’s Languages: A Typological Survey. Volume 1: Eurasia, North America, South America, Berlin, De Gruyter Mouton, 2026, pp. 57 - 86 [Chapter or essay]",
+      "citation": "Mauri, Caterina; Sansò, Andrea, A diachronic view on non-verbal predication, in: Non-verbal Predication in the World’s Languages: A Typological Survey. Volume 1: Eurasia, North America, South America, Berlin, De Gruyter Mouton, 2026, pp. 57 - 85 (COMPARATIVE HANDBOOKS OF LINGUISTICS) [Chapter or essay]Open Access",
       "pages": "57-86",
       "url": "https://doi.org/10.1515/9783110730982-002",
-      "open_access": false,
+      "open_access": true,
       "type": "chapters",
       "link_type": "doi",
       "editors": [
@@ -71,7 +71,6 @@
       ],
       "container_title": "Other: Ambiguity, Constraints, and Change",
       "publisher": "BRILL",
-      "publisher_place": "",
       "themes": [
         "typology",
         "categories",
@@ -259,6 +258,25 @@
       ]
     },
     {
+      "title": "‘Or’ cycles",
+      "authors": "Ariel, Mira; Mauri, Caterina",
+      "year": 2025,
+      "citation": "Ariel, Mira; Mauri, Caterina, ‘Or’ cycles, in: Cyclic Change in Grammar and Discourse, Oxford, Oxford University Press, 2025, pp. 220 - 246 (OXFORD STUDIES IN DIACHRONIC AND HISTORICAL LINGUISTICS) [Chapter or essay]Open Access",
+      "pages": "220-246",
+      "url": "https://doi.org/10.1093/9780198940661.003.0010",
+      "open_access": true,
+      "type": "chapters",
+      "link_type": "doi",
+      "editors": [],
+      "container_title": "Cyclic Change in Grammar and Discourse",
+      "publisher": "Oxford University PressOxford",
+      "publisher_place": "",
+      "themes": [
+        "interaction",
+        "typology"
+      ]
+    },
+    {
       "title": "Presentazione",
       "authors": "Ballarè, Silvia; Mauri, Caterina",
       "year": 2025,
@@ -272,9 +290,7 @@
         "Silvia Ballarè",
         "Caterina Mauri"
       ],
-      "container_title": "",
       "publisher": "CLUB – Circolo Linguistico dell'Università di Bologna",
-      "publisher_place": "",
       "themes": []
     },
     {
@@ -302,10 +318,8 @@
       "open_access": true,
       "type": "chapters",
       "link_type": "doi",
-      "editors": [],
       "container_title": "Expressing Surprise at the Crossroads",
       "publisher": "De Gruyter",
-      "publisher_place": "",
       "themes": [
         "interaction",
         "categories"
@@ -321,29 +335,8 @@
       "open_access": true,
       "type": "chapters",
       "link_type": "doi",
-      "editors": [],
       "container_title": "Expanding the Boundaries of Epistemicity",
       "publisher": "De Gruyter",
-      "publisher_place": "",
-      "themes": [
-        "interaction",
-        "typology"
-      ]
-    },
-    {
-      "title": "‘Or’ cycles",
-      "authors": "Ariel, Mira; Mauri, Caterina",
-      "year": 2025,
-      "citation": "Ariel, Mira; Mauri, Caterina, ‘Or’ cycles, in: Cyclic Change in Grammar and Discourse, Oxford, Oxford University Press, 2025, pp. 220 - 246 (OXFORD STUDIES IN DIACHRONIC AND HISTORICAL LINGUISTICS) [Chapter or essay]Open Access",
-      "pages": "220-246",
-      "url": "https://doi.org/10.1093/9780198940661.003.0010",
-      "open_access": true,
-      "type": "chapters",
-      "link_type": "doi",
-      "editors": [],
-      "container_title": "Cyclic Change in Grammar and Discourse",
-      "publisher": "Oxford University PressOxford",
-      "publisher_place": "",
       "themes": [
         "interaction",
         "typology"
@@ -373,10 +366,8 @@
       "open_access": true,
       "type": "chapters",
       "link_type": "doi",
-      "editors": [],
       "container_title": "Indexicality",
       "publisher": "De Gruyter",
-      "publisher_place": "",
       "themes": [
         "interaction",
         "categories"
@@ -623,10 +614,8 @@
       "open_access": true,
       "type": "chapters",
       "link_type": "doi",
-      "editors": [],
       "container_title": "Studies in Language Companion Series",
       "publisher": "John Benjamins Publishing Company",
-      "publisher_place": "",
       "themes": [
         "interaction",
         "categories"
@@ -657,10 +646,8 @@
       "open_access": false,
       "type": "chapters",
       "link_type": "doi",
-      "editors": [],
       "container_title": "Studies in Language Companion Series",
       "publisher": "John Benjamins Publishing Company",
-      "publisher_place": "",
       "themes": [
         "interaction",
         "categories"
