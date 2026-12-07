@@ -71,6 +71,7 @@
       ],
       "container_title": "Other: Ambiguity, Constraints, and Change",
       "publisher": "BRILL",
+      "publisher_place": "",
       "themes": [
         "typology",
         "categories",
@@ -290,7 +291,9 @@
         "Silvia Ballarè",
         "Caterina Mauri"
       ],
+      "container_title": "",
       "publisher": "CLUB – Circolo Linguistico dell'Università di Bologna",
+      "publisher_place": "",
       "themes": []
     },
     {
@@ -318,8 +321,10 @@
       "open_access": true,
       "type": "chapters",
       "link_type": "doi",
+      "editors": [],
       "container_title": "Expressing Surprise at the Crossroads",
       "publisher": "De Gruyter",
+      "publisher_place": "",
       "themes": [
         "interaction",
         "categories"
@@ -335,8 +340,10 @@
       "open_access": true,
       "type": "chapters",
       "link_type": "doi",
+      "editors": [],
       "container_title": "Expanding the Boundaries of Epistemicity",
       "publisher": "De Gruyter",
+      "publisher_place": "",
       "themes": [
         "interaction",
         "typology"
@@ -366,8 +373,10 @@
       "open_access": true,
       "type": "chapters",
       "link_type": "doi",
+      "editors": [],
       "container_title": "Indexicality",
       "publisher": "De Gruyter",
+      "publisher_place": "",
       "themes": [
         "interaction",
         "categories"
@@ -438,6 +447,21 @@
       ]
     },
     {
+      "title": "Diversità e inclusione. Quando le parole sono importanti",
+      "authors": "Fusari, Sabrina; Ivancic, Barbara; Mauri, Caterina",
+      "year": 2022,
+      "citation": "Fusari, Sabrina; Ivancic, Barbara; Mauri, Caterina (a cura di): Elvira Mujcic, Giovanni Labriola, Caterina Mauri, Francesca Masini, Claudia Borghetti, Marianna Bolognesi, Ines Peta, Nahid Norozi, Jane Helen Johnson, Mariangela Picciuolo, Serena Baiesi, Marco Prandoni, Silvia Albertazzi, Lorenzo Mari, Michele Morselli, Carlotta Farese, Gilberta Golinelli, Claudia Roberta Combei, Antonella Luporini, Ana Pano Alaman, Monica Turci, Rita Monticelli, Paola Scrolavezza, Eva-Maria Thüne, Roberto Vecchi, Alessandro Zironi, Diversità e inclusione. Quando le parole sono importanti, Milano, Meltemi Press srl, 2022, pp. 260 . [Editorship]",
+      "pages": "260",
+      "url": "https://www.meltemieditore.it/catalogo/diversita-e-inclusione/",
+      "open_access": false,
+      "type": "edited",
+      "link_type": "official_publication",
+      "themes": [
+        "typology",
+        "categories"
+      ]
+    },
+    {
       "title": "Diversity, discourse, diachrony: A converging evidence methodology for grammar emergence",
       "authors": "Mauri Caterina; Masini Francesca",
       "year": 2022,
@@ -457,21 +481,6 @@
         "interaction",
         "typology",
         "data"
-      ]
-    },
-    {
-      "title": "Diversità e inclusione. Quando le parole sono importanti",
-      "authors": "Fusari, Sabrina; Ivancic, Barbara; Mauri, Caterina",
-      "year": 2022,
-      "citation": "Fusari, Sabrina; Ivancic, Barbara; Mauri, Caterina (a cura di): Elvira Mujcic, Giovanni Labriola, Caterina Mauri, Francesca Masini, Claudia Borghetti, Marianna Bolognesi, Ines Peta, Nahid Norozi, Jane Helen Johnson, Mariangela Picciuolo, Serena Baiesi, Marco Prandoni, Silvia Albertazzi, Lorenzo Mari, Michele Morselli, Carlotta Farese, Gilberta Golinelli, Claudia Roberta Combei, Antonella Luporini, Ana Pano Alaman, Monica Turci, Rita Monticelli, Paola Scrolavezza, Eva-Maria Thüne, Roberto Vecchi, Alessandro Zironi, Diversità e inclusione. Quando le parole sono importanti, Milano, Meltemi Press srl, 2022, pp. 260 . [Editorship]",
-      "pages": "260",
-      "url": "https://www.meltemieditore.it/catalogo/diversita-e-inclusione/",
-      "open_access": false,
-      "type": "edited",
-      "link_type": "official_publication",
-      "themes": [
-        "typology",
-        "categories"
       ]
     },
     {
@@ -614,8 +623,10 @@
       "open_access": true,
       "type": "chapters",
       "link_type": "doi",
+      "editors": [],
       "container_title": "Studies in Language Companion Series",
       "publisher": "John Benjamins Publishing Company",
+      "publisher_place": "",
       "themes": [
         "interaction",
         "categories"
@@ -646,8 +657,10 @@
       "open_access": false,
       "type": "chapters",
       "link_type": "doi",
+      "editors": [],
       "container_title": "Studies in Language Companion Series",
       "publisher": "John Benjamins Publishing Company",
+      "publisher_place": "",
       "themes": [
         "interaction",
         "categories"
@@ -1582,6 +1595,20 @@
       ]
     },
     {
+      "title": "recensione di M. Haspelmath (ed.), Coordinating Constructions, Amsterdam, Philadeplhia: John Benjamins (2004)",
+      "authors": "Mauri Caterina",
+      "year": 2004,
+      "citation": "Mauri Caterina, Review of: recensione di M. Haspelmath (ed.), Coordinating Constructions, Amsterdam, Philadeplhia: John Benjamins (2004), «ARCHIVIO GLOTTOLOGICO ITALIANO», 2008, XCIII, pp. 110 - 123 [Review]",
+      "pages": "110-123",
+      "url": "",
+      "open_access": false,
+      "type": "other",
+      "link_type": "citation_only",
+      "themes": [
+        "typology"
+      ]
+    },
+    {
       "title": "The irreality of alternatives: towards a typology of disjunction",
       "authors": "Mauri Caterina",
       "year": 2008,
@@ -1605,20 +1632,6 @@
       "url": "",
       "open_access": false,
       "type": "articles",
-      "link_type": "citation_only",
-      "themes": [
-        "typology"
-      ]
-    },
-    {
-      "title": "recensione di M. Haspelmath (ed.), Coordinating Constructions, Amsterdam, Philadeplhia: John Benjamins (2004)",
-      "authors": "Mauri Caterina",
-      "year": 2004,
-      "citation": "Mauri Caterina, Review of: recensione di M. Haspelmath (ed.), Coordinating Constructions, Amsterdam, Philadeplhia: John Benjamins (2004), «ARCHIVIO GLOTTOLOGICO ITALIANO», 2008, XCIII, pp. 110 - 123 [Review]",
-      "pages": "110-123",
-      "url": "",
-      "open_access": false,
-      "type": "other",
       "link_type": "citation_only",
       "themes": [
         "typology"
