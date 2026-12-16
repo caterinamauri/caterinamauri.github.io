@@ -15,6 +15,22 @@
       "themes": [
         "data"
       ]
+    },
+    {
+      "title": "KIPasti: a corpus of kitchen-table conversations in Italian",
+      "authors": "Mauri, Caterina; Ballarè, Silvia; Zucchini, Eleonora",
+      "year": 2026,
+      "citation": "Mauri, Caterina; Ballarè, Silvia; Zucchini, Eleonora, KIPasti: a corpus of kitchen-table conversations in Italian, «CUADERNOS DE FILOLOGÍA ITALIANA», 2026, 33, pp. 103 - 124. [Scientific article]Open Access",
+      "container_title": "Cuadernos de Filología Italiana",
+      "pages": "103–124",
+      "url": "https://doi.org/10.5209/cfit.103777",
+      "open_access": true,
+      "type": "articles",
+      "link_type": "doi",
+      "themes": [
+        "interaction",
+        "data"
+      ]
     }
   ]
 }

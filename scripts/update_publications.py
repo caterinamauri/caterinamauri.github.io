@@ -364,8 +364,8 @@ def write_archives(publications, preserve_resources=False):
 
     for item in iris_resources:
         if item.get("title", "").casefold() in {"corpus kiparla", "kiparla corpus"}:
-            item["title"] = "KIParla Corpus"
-            item["citation"] = item.get("citation", "").replace(", Corpus KIParla,", ", KIParla Corpus,")
+            item["title"] = "KIParla corpus"
+            item["citation"] = item.get("citation", "").replace(", Corpus KIParla,", ", KIParla corpus,")
 
     # KIParla Forest is an official external resource but is not currently
     # represented in IRIS with its Universal Dependencies access point.
@@ -373,7 +373,7 @@ def write_archives(publications, preserve_resources=False):
         "title": "KIParla Forest",
         "authors": "Pannitto, Ludovica; Zucchini, Eleonora; Bosco, Cristina; Mauri, Caterina; Sanguinetti, Manuela; Cocco, Esther",
         "year": 2025,
-        "citation": "A Universal Dependencies treebank of spoken Italian in interaction, based on KIParla.",
+        "citation": "A Universal Dependencies treebank of spoken Italian in interaction, based on the KIParla corpus.",
         "url": "https://universaldependencies.org/treebanks/it_kiparlaforest/index.html",
         "open_access": True,
         "type": "resources",
